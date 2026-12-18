@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Usman Saeed</h1>
-<h3 align="center">Junior Software Developer & AI Engineer</h3>
+<h3 align="center">Software Developer & AI Engineer</h3>
 
 
 
